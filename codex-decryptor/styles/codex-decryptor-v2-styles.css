@@ -253,6 +253,36 @@ div.entry-content > img {
 	background-color: var(--main-bg-color);
 }
 
+table {
+	margin-top: 0.75rem;
+	margin-bottom: 0.5rem;
+	border: 0.1rem solid var(--text-color);
+	border-collapse: collapse;
+}
+
+table .center {
+	text-align:center;
+}
+
+table .nowrap {
+	white-space: nowrap;
+}
+
+th, td {
+	background-color: var(--text-bg-color);
+	border: 0.1rem solid var(--text-color);
+	box-shadow: 0 0 0.75rem var(--text-table-glow-color),
+				inset 0 0 0.75rem var(--text-table-glow-color);
+	padding:0.75rem;
+}
+
+th {
+	text-align:center;
+	color: var(--accent-color);
+	text-shadow: var(--accent-text-glow-color) 0 0 0.5rem;
+	font-weight: bold;
+}
+
 /* TOOLTIP FORMATTING */
 #tooltip {
 	position:fixed;
@@ -321,6 +351,16 @@ img.dropdownarrow {
 
 /* Highlights and other special text effect stylings */
 
+main h3 {
+	font-weight: bold;
+	font-size: 1.25rem;
+	color: var(--main-color);
+	text-shadow: var(--main-text-glow-color) 0 0 0.5rem;
+	text-decoration:none;
+	margin-top: 2rem;
+	margin-bottom: 0.375rem;
+}
+
 .entrylink {
 	font-weight: bold;
 	color: var(--main-color);
@@ -340,10 +380,12 @@ main strong {
 	color: var(--accent-color);
 	font-weight: normal;
 	text-shadow: var(--accent-text-glow-color) 0 0 0.5rem;
+	background-color: var(--transparent);
 }
 
-main span.bold {
+main .bold {
 	font-weight: bold;
+	background-color:var(--transparent);
 }
 
 main span.redacted {
@@ -353,7 +395,7 @@ main span.redacted {
 	box-shadow: 0 0 0.75rem var(--main-box-glow-color);
 }
 
-main span.pink {
+main .pink {
 	color: var(--main-color);
 	text-shadow: var(--main-text-glow-color) 0 0 0.5rem;
 }

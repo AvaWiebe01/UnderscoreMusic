@@ -520,3 +520,189 @@ categories:
                     The current accepted explanation attributes the event to a celestial object about <strong>2,750,000,000 kilometers</strong> away: the <strong>Frequency Annihilator</strong>.
                     There is no evidence of this object existing prior to the Divergence, and study of its <strong>electromagnetic signature</strong> has revealed clues that strongly point towards an infinite multiverse of unsynchronized timelines.
                     The creator or ultimate purpose of the Frequency Annihilator is unknown.<br>
+
+    -   category-key: catMedia
+        category-title: Media
+        category-icon: "/images/codex-decryptor/icons/media.png"
+        category-entries:
+
+            -   entry-key: entFrostBreaker
+                entry-title: "Sequence: Frostbreaker"
+                entry-html: |
+                    A 2038 free-to-play <strong>fantasy MMORPG</strong> developed and maintained by New Archon gaming company <strong>LucianaGames</strong>.<br>
+
+                    <h3>Plot</h3>
+                    5 years ago, a dark icy mist spread over the lands of <strong>Qithara</strong>, turning the once vibrant forests and plains into pale, empty shells, devoid of any natural life.
+                    Horrific misshapen monsters began invading the now struggling villages, pillaging any remaining food and killing anyone they encountered.
+                    Those trained in combat took up arms to defend their families and friends, but the overwhelming army of <strong>glacial beasts</strong> never relented.
+                    No matter how fiercely they fought, the citizens would eventually fall.<br>
+                    <br>
+
+                    In a last-ditch effort to repel the beasts, the world's remaining magic-bearers gathered and conducted a <strong>summoning ritual</strong> to bring forth the ancient god of fire, Ignis.
+                    Hundreds of mages expended their last reserves of energy, and yet it still wasn't enough to revive the long-dead Ignis.
+                    Their magical energy, now taking physical form, shattered into pieces, filling the sky with <strong>shards of mana</strong> flying in all directions.
+                    As one landed near the mages, it was clear that their prayers had somehow been answered.
+                    From the shard emerged a being that would come to be known as a <strong>Breaker</strong> - A guardian born from pure magic.
+                    Though the mages had lost their ability to harness magic, they had summoned thousands of Breakers across Qithara, each one just as determined to kill the monsters which threatened to extinguish all life.
+                    Alongside the Breakers, the remaining citizens of Qithara vowed to <strong>banish the mist</strong> and take down whatever force is behind it.<br>
+
+                    <h3>Gameplay</h3>
+                    Players take on the role of Breakers, working to restore the world of Qithara from an icy calamity.
+                    FrostBreaker focuses on real-time action combat and bullet-hell style evasion.
+                    Breakers team up in parties of up to 4 to take on dungeons and boss encounters using one of 6 classes.<br>
+                    <br>
+
+                    <table>
+                        <tr>
+                            <td class="center"><span class="bold">Incantis</span></td>
+                            <td>A <strong>ranged</strong> class that can equip a variety of <strong>elemental weapons</strong> to cast synergizing offensive and defensive spells.</td>
+                        </tr>
+                        <tr>
+                            <td class="center"><span class="bold">Necreos</span></td>
+                            <td>A <strong>ranged</strong> class focused on <strong>summoning</strong> and commanding allied spirits to distract and destroy enemies.</td>
+                        </tr>
+                        <tr>
+                            <td class="center"><span class="bold">Aegis</span></td>
+                            <td>A <strong>melee</strong> class with slow movement and high health, that can create <strong>protective barriers</strong> to destroy projectiles.</td>
+                        </tr>
+                        <tr>
+                            <td class="center"><span class="bold">Devorus</span></td>
+                            <td>A <strong>versatile</strong> class that can absorb enemy attacks and temporarily <strong>steal their abilities</strong>.</td>
+                        </tr>
+                        <tr>
+                            <td class="center"><span class="bold">Nebulo</span></td>
+                            <td>A <strong>melee</strong> class that can slow nearby projectiles and quickly <strong>evade</strong> attacks.</td>
+                        </tr>
+                        <tr>
+                            <td class="center"><span class="bold">Revis</span></td>
+                            <td>A <strong>ranged</strong> class with a focus on creating <strong>healing zones</strong> for themselves and their allies.</td>
+                        </tr>
+                    </table>
+                    <br>
+
+                    Breakers are free to <strong>explore</strong> the extensive lands of Qithara, where they can harvest crafting resources, complete environmental puzzles, fight in world events, and accept side-quests from citizens in need.
+                    In addition to unlocking new Breakers, players can <strong>customize</strong> their appearance with an assortment of unlockable weapons, outfits, face paints, and other cosmetic effects.<br>
+
+                    <h3>Characters</h3>
+
+                    <table>
+                        <tr>
+                            <th>Name</th>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr> 
+                            <td class="nowrap center"><span class="bold">Miko</span>, Mystic Enchantress</td>
+                            <td class="nowrap center">Incantis</td>
+                            <td>
+                                Long wavy white hair in a side braid, fox ears and tail, green eyes.<br>
+                                <br>
+                                A quiet and reserved woman who has mastered the art of spellcasting. She wields her powers to protect the citizens of Qithara, as she feels that is the only way to fulfill her purpose as a Breaker.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nowrap center"><span class="bold">Veldian</span>, Grim Summoner</td>
+                            <td class="nowrap center">Necreos</td>
+                            <td>
+                                Shoulder-length black hair, orange eyes.<br>
+                                <br>
+                                A serious and dedicated mage who doesn’t take no for an answer. His true goal is to find out who created him, by any means necessary – even raising the dead as his minions.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nowrap center"><span class="bold">Evinselle</span>, Starbound Guardian</td>
+                            <td class="nowrap center">Aegis</td>
+                            <td>
+                                Long pink hair in a ponytail, cat ears and tail, pink eyes.<br>
+                                <br>
+                                Though she seems a carefree soul, she’s fiercely protective of all innocent lives, using her shielding powers to take on the frontlines. 
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nowrap center"><span class="bold">Allena</span>, Cursed Lifereaver</td>
+                            <td class="nowrap center">Devorus</td>
+                            <td>
+                                Shoulder-length brown hair, wolf ears and tail, blue eyes.<br>
+                                [Appearance changes based on absorbed abilities]<br>
+                                <br>
+                                Cursed with a requirement to absorb life force to survive, she vowed to only use her abilities on monsters, turning their own attacks against them. Still, she never stopped searching for an antidote to the poison inside her.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nowrap center"><span class="bold">Stellaria</span>, Demonic Blade</td>
+                            <td class="nowrap center">Nebulos</td>
+                            <td>
+                                Long purple hair in twintails, black horns and demon tail, red eyes.<br>
+                                <br>
+                                Despite her intimidating appearance, she finds joy in making friends with everyone she can. Her evasion spells keep her in close-range battle against foes.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nowrap center"><span class="bold">Finch</span>, Defiant Sharpshooter</td>
+                            <td class="nowrap center">Revis</td>
+                            <td>
+                                Short reddish-orange hair, brown eyes.<br>
+                                <br>
+                                A kind marksman who uses his deadly aim and healing magic to support allies. He doesn’t hesitate to jump into nearby conflict if he sees someone in danger.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="center">...</td>
+                            <td class="center">...</td>
+                            <td class="center">...</td>
+                        </tr>
+                    </table>
+
+                    <h3>Monetization</h3>
+
+                    FrostBreaker is free-to-play and makes revenue through its premium currency, <strong>Frost Jewels</strong>.
+                    Cosmetic items and consumable packs are sold for varying amounts of Frost Jewels.
+                    There are no items exclusive to the premium shop – all cosmetics can also be earned through gameplay, and many late-game cosmetics are only obtainable through gameplay.<br>
+                    <br>
+
+                    Players unlock one chosen Breaker at the start of their story, and additional Breakers can be chosen as the main story progresses.
+                    Breakers can also be purchased for Frost Jewels, or using <strong>late-game currency</strong> earnable after completing the 1.0 main questline.   
+
+            -   entry-key: entSeekersOfExaltia
+                entry-title: Seekers of Exaltia
+                entry-html: |
+                    A completed <strong>3-season anime</strong> produced by New Archon studio <strong>Link Time</strong>, running from 2039 to 2042.<br>
+
+                    <h3>Plot Synopsis</h3>
+                    Following a high-reward slaying bounty posted in the local tavern, four competing <strong>adventurers</strong> show up to the listed dungeon, crossing paths and sparking flames as they race to reach the final room first.
+                    As they each enter the supposed demon's lair, they find themselves facing an ancient god: the <strong>Spirit of Exaltia</strong>.
+                    A terrible pain erupts in their heads as the spirit embeds itself into their minds, <strong>cursing</strong> them to enact its will to be resurrected.
+                    Now forced to work together, the group begrudgingly exits the dungeon and sets off towards their first unwilling goal: retrieving Exaltia's soul stone.
+                    Yet, a plan has already started to form, one that will require the party to cast aside their grudges and use their combined strength to <strong>break themselves free</strong> from their cursed bonds.<br>
+
+                    <h3>Characters</h3>
+                    
+                    <strong><b>Nemi</b></strong><br>
+                    <strong>></strong> Age: 20<br>
+                    <strong>></strong> Race: Enuki  (Raccoon)<br>
+                    <strong>></strong> Having grown up with four younger brothers, Nemi learned early that she needed to be independent to survive. She spread her wings as soon as possible, leaving her family to carve out a life of her own as an adventurer. She's crossed paths with Si'elta previously, with a fierce competition emerging between the two as they vied for the local bounties.<br>
+                    <br>
+
+                    <strong><b>Si'elta</b></strong><br>
+                    <strong>></strong> Age: 21<br>
+                    <strong>></strong> Race: Fenyan (Cat)<br>
+                    <strong>></strong> Ever since she was little, Si'elta looked up to the explorers who passed through her village, aspiring to one day become as strong and brave as them. Her grandparents, though they loved her dearly, didn't understand her dreams, wanting her to continue running their family's leatherworking shop. With a thirst for adventure that life as a shopkeeper couldn't satiate, Si'elta left home, promising to bring back gold for her grandparents whenever she could.<br>
+                    <br>
+
+                    <strong><b>Lineth</b></strong><br>
+                    <strong>></strong> Age: 25<br>
+                    <strong>></strong> Race: Nedrac (Dragon)<br>
+                    <strong>></strong> The tradition of Lineth's clan is for men to become warriors, and he didn't dare disobey his elders. From his youth, he was trained to fight, rip, claw, tear, and very little else. Now, he seeks out high priority threats to keep his clan safe, occasionally running in with the local adventurers, who he sees as below a loyal warrior such as himself.<br>
+                    <br>
+
+                    <strong><b>Enrique</b></strong><br>
+                    <strong>></strong> Age: 24<br>
+                    <strong>></strong> Race: Mawu (Wolf)<br>
+                    <strong>></strong> Born to the royal family, Enrique learned of the unethical practices his father employed once he turned 18. Unwilling to continue in his footsteps, Enrique struck out on his own, hoping to one day return stronger and right his family's wrongs. He spends his time training in combat and connecting with the other villagers, planning his eventual rebellion against the King.<br>
+                    <br>
+
+                    <strong><b>Spirit of Exaltia</b></strong><br>
+                    <strong>></strong> Age: Unknown<br>
+                    <strong>></strong> Race: Ancient<br>
+                    <strong>></strong> Very little is known about Exaltia, one of the five Ancient gods of the world. It's told in legend that they betrayed the other Ancients to create the world in their image, though nobody knows whether they were actually successful in this plan.<br>
+                    <br>
