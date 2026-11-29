@@ -1,0 +1,210 @@
+main h1 {
+	font-family:"spacemono", "Courier New", monospace;
+	background-color:var(--text-bg-color);
+	text-align:center;
+	font-size:4vw;
+	text-shadow: var(--text-glow-color) 0 0 0.75rem;
+	border:0.3rem solid var(--text-color);
+	box-shadow: 0 0 0.75rem var(--text-glow-color),
+				inset 0 0 0.75rem var(--text-glow-color);
+	padding:1rem;
+}
+
+h2 {
+    background-color: var(--transparent);
+    text-align:center;
+    margin:0.5rem;
+    font-size: 2.5rem;
+    color: var(--text-color);
+    text-shadow: var(--text-glow-color) 0 0 0.75rem;
+}
+
+h3 {
+    background-color: var(--transparent);
+    text-align:center;
+    font-weight:normal;
+    font-size: 1rem;
+    text-shadow: var(--text-glow-color) 0 0 0.75rem;
+    margin:0.5rem;
+}
+
+main .body_content {
+	position:relative;
+	right:0;
+	font-family:"spacemono", "Courier New", monospace;
+	animation: 0.5s ease-in-out 1 reverse left-in;
+}
+
+table {
+    border-collapse: collapse;
+    width:100%;
+    margin-top: 3rem;
+}
+
+.subtable {
+    margin:1rem;
+    width: calc(100% - 2rem);
+} 
+
+.subtable td {
+    border: 0.1rem solid var(--text-color);
+    box-shadow: 0 0 0.75rem var(--text-glow-color),
+        inset 0 0 0.75rem var(--text-glow-color);
+    font-size: 1.5rem;
+    padding:0.75rem;
+    width:50%;
+    text-wrap: nowrap;
+}
+
+.subtable td.name {
+    font-size: 1.5rem;
+    text-wrap:nowrap;
+    width: 20%;
+    text-align:center;
+}
+
+.subtable td.description {
+    font-size: 1rem;
+    text-wrap:wrap;
+    width: 80%;
+}
+
+/* Arcs */
+
+#arcs {
+	border: 0.3rem solid var(--main-color);
+    box-shadow: 0 0 0.75rem var(--main-box-glow-color),
+        inset 0 0 0.75rem var(--main-box-glow-color);
+}
+
+#arcs td {
+    border: 0.3rem solid var(--main-color);
+    box-shadow: 0 0 0.75rem var(--main-box-glow-color),
+        inset 0 0 0.75rem var(--main-box-glow-color);
+}
+
+#arcs td.title {
+    background-color: var(--main-bg-color-2);
+}
+
+#arcs td {
+    background-color: var(--main-bg-color);
+}
+
+.tag {
+    background-color: var(--transparent);
+    color: var(--accent-color);
+    font-size: 1rem;
+}
+
+/* Side Stories */
+
+#side_stories {
+	border: 0.3rem solid var(--accent-color);
+    box-shadow: 0 0 0.75rem var(--accent-box-glow-color),
+        inset 0 0 0.75rem var(--accent-box-glow-color);
+}
+
+#side_stories td {
+    border: 0.3rem solid var(--accent-color);
+    box-shadow: 0 0 0.75rem var(--accent-box-glow-color),
+        inset 0 0 0.75rem var(--accent-box-glow-color);
+}
+
+#side_stories td.title {
+    background-color: var(--accent-bg-color-2);
+}
+
+#side_stories td {
+    background-color: var(--accent-bg-color);
+}
+
+main #side_stories button {
+	box-shadow: 0 0 0.75rem var(--accent-box-glow-color),
+				inset 0 0 0.75rem var(--accent-box-glow-color);
+	
+	border: 0.3rem solid var(--accent-color);
+    background-color: var(--accent-bg-color-2);
+    height:auto;
+}
+
+/* Non Canon Stories */
+
+#non_canon_stories {
+	border: 0.3rem solid var(--alt-accent-color);
+    box-shadow: 0 0 0.75rem var(--alt-accent-box-glow-color),
+        inset 0 0 0.75rem var(--alt-accent-box-glow-color);
+}
+
+#non_canon_stories td {
+    border: 0.3rem solid var(--alt-accent-color);
+    box-shadow: 0 0 0.75rem var(--alt-accent-box-glow-color),
+        inset 0 0 0.75rem var(--alt-accent-box-glow-color);
+}
+
+#non_canon_stories td.title {
+    background-color: var(--alt-accent-bg-color-2);
+}
+
+#non_canon_stories td {
+    background-color: var(--alt-accent-bg-color);
+}
+
+main #non_canon_stories button {
+	box-shadow: 0 0 0.75rem var(--alt-accent-box-glow-color),
+				inset 0 0 0.75rem var(--alt-accent-box-glow-color);
+	
+	border: 0.3rem solid var(--alt-accent-color);
+    background-color: var(--alt-accent-bg-color-2);
+    height:auto;
+}
+
+/* Button formatting */
+
+main button {
+	font-family: 'spacemono', 'Courier New', monospace;
+	font-weight: bold;
+	font-size: 1.5rem;
+	color: var(--text-color);
+	
+	text-shadow: var(--text-glow-color) 0 0 0.75rem;
+	box-shadow: 0 0 0.75rem var(--main-box-glow-color),
+				inset 0 0 0.75rem var(--main-box-glow-color);
+	
+	border: 0.3rem solid var(--main-color);
+    background-color: var(--main-bg-color-2);
+	height:5rem;
+	padding: 0.5rem;
+	text-align:center;
+	
+
+    display: flex;
+    align-items:center;
+    margin:auto;
+
+	transition-duration: 0.2s;
+	
+	cursor:pointer;
+}
+
+main button:hover {
+    transform: scale(1.05, 1.05);
+	transition-duration:0.1s;
+}
+
+main button:active {
+	transform: scale(0.95, 0.95);
+	transition-duration:0.05s;
+}
+
+main button.activated {
+	border-width:1rem;
+}
+
+main button img {
+    height: 2rem;
+    width: 2rem;
+    margin-left:0.5rem;
+    background-color: var(--transparent);
+}
+
