@@ -314,6 +314,12 @@ categories:
                             <strong>&gt;</strong> Proxy recruitment assessments team<br>
                             <strong>&gt;</strong> X-class training development team<br>
                             <br>
+                        sub-entries:
+                        
+                            -   entry-key: entRavenAshgateLife
+                                entry-title: Life
+                                entry-html: |
+                                    I was born in
 
     -   category-key: catOrganizations
         category-title: Organizations
@@ -527,8 +533,11 @@ categories:
         category-entries:
 
             -   entry-key: entFrostBreaker
-                entry-title: "Sequence: Frostbreaker"
+                entry-title: "Sequence: FrostBreaker"
                 entry-html: |
+                    <img class="title-img" src="/images/codex-decryptor/frostbreaker.png">
+                    <br>
+
                     A 2038 free-to-play <strong>fantasy MMORPG</strong> developed and maintained by New Archon gaming company <strong>LucianaGames</strong>.<br>
 
                     <h3>Plot</h3>
@@ -666,6 +675,9 @@ categories:
             -   entry-key: entSeekersOfExaltia
                 entry-title: Seekers of Exaltia
                 entry-html: |
+                    <img class="title-img" src="/images/codex-decryptor/exaltia.png">
+                    <br>
+
                     A completed <strong>3-season anime</strong> produced by New Archon studio <strong>Link Time</strong>, running from 2039 to 2042.<br>
 
                     <h3>Plot Synopsis</h3>
