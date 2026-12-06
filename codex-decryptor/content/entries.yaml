@@ -314,6 +314,24 @@ categories:
                             <strong>&gt;</strong> Proxy recruitment assessments team<br>
                             <strong>&gt;</strong> X-class training development team<br>
                             <br>
+                        sub-entries:
+                        
+                            -   entry-key: entRavenAshgateLife
+                                entry-title: Life
+                                entry-html: |
+                                    I was born on March 3rd, 2012, in <span class="entrylink" target="entCentral">Central</span>, <span class="entrylink" target="entNewArchon">New Archon</span>.
+                                    The <span class="entrylink" target="entCodex">Codex</span> was switched on when I was a teenager.
+                                    I was there to witness its exploitation by the desperate and the destructive, the data breaches exposing just how invasive surveillance had been.
+                                    My parents had always stressed the importance of skepticism towards new technologies, and even though my pre-teen self had resented the limits they imposed on my technology usage, the city's fall into chaos opened my eyes to just how right they'd been to instill those values into me.<br>
+                                    <br>
+                                    When I learned of <span class="entrylink" target="entHyperBeam">Hyper Beam</span>'s formation through a friend, I wasn't optimistic.
+                                    I thought that their proposed idea to combat the city's rise in crime by exploiting the Codex's vulnerabilities against criminals seemed flawed and shortsighted.
+                                    After all, wouldn't that only make the problem worse?
+                                    They'd be using the exact same invasive technology that got us into this situation.<br>
+                                    <br>
+                                    In the end, I realized that the only way I'd be able to make a difference would be to join as an <span class="define">operator</span>.
+                                    Hyper Beam was gaining more and more traction as young people rallied together against the corporations and criminal rings that threatened their home.
+                                    If I was truly dedicated to protecting the city, I would climb the ranks and make sure we used our strength responsibly.
 
     -   category-key: catOrganizations
         category-title: Organizations
@@ -529,6 +547,9 @@ categories:
             -   entry-key: entFrostBreaker
                 entry-title: "Sequence: FrostBreaker"
                 entry-html: |
+                    <img class="title-img" src="/images/codex-decryptor/frostbreaker.png">
+                    <br>
+
                     A 2038 free-to-play <strong>fantasy MMORPG</strong> developed and maintained by New Archon gaming company <strong>LucianaGames</strong>.<br>
 
                     <h3>Plot</h3>
@@ -666,6 +687,9 @@ categories:
             -   entry-key: entSeekersOfExaltia
                 entry-title: Seekers of Exaltia
                 entry-html: |
+                    <img class="title-img" src="/images/codex-decryptor/exaltia.png">
+                    <br>
+
                     A completed <strong>3-season anime</strong> produced by New Archon studio <strong>Link Time</strong>, running from 2039 to 2042.<br>
 
                     <h3>Plot Synopsis</h3>
