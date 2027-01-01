@@ -332,6 +332,37 @@ categories:
                                     In the end, I realized that the only way I'd be able to make a difference would be to join as an <span class="define">operator</span>.
                                     Hyper Beam was gaining more and more traction as young people rallied together against the corporations and criminal rings that threatened their home.
                                     If I was truly dedicated to protecting the city, I would climb the ranks and make sure we used our strength responsibly.
+            
+            -   entry-key: entCitizens
+                entry-title: Citizens
+                entry-html: ""
+                entry-photo: null
+                sub-entries:
+
+                    -   entry-key: entShioPrima
+                        entry-title: Shio Prima
+                        entry-photo: "/images/codex-decryptor/shio_prima_image.png"
+                        entry-html: |
+                            <span class="entry-subtitle"><strong><b>Profile:</b></strong></span><br>
+                            <br>
+                            
+                            <strong>Identity</strong>: Shio Prima<br>
+                            <strong>Date of Birth</strong>: October 10, 2025<br>
+                            <strong>Location of Birth</strong>: South Central<br>
+                            <strong>Specialization</strong>: Information Broker - Reconnaissance, Hacking & Surveillance<br>
+                            <br>
+
+                            <strong>Notes</strong>: 
+                            Shio is a valuable asset, providing reliable access to schedules, expected routines, and blackmail relating to <span class="entrylink" target="entHyperBeam">Hyper Beam</span> targets and POIs.  
+                            In monitored <span class="define">operator</span> interactions, she displays a smug confidence, calculating negotiation skills, and expertise in the art of observation and information gathering.<br>
+                            <br>
+                            Shio remains unaffiliated with all clients. As such:<br>
+                            <strong>-</strong> Care must be taken to keep sensitive Hyper Beam information private.<br>
+                            <strong>-</strong> Her methods may involve actions which break the Hyper Beam ethics policy.<br>
+                            <br>
+                            
+                            <strong>Assessment:</strong> Dangerous, yet extremely useful.<br>
+
 
     -   category-key: catOrganizations
         category-title: Organizations
